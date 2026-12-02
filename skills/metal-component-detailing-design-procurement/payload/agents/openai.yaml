@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "金属构件深化设计服务采购商机"
+display_name_en: "Metal Component Detailing Design Procurement Assistant"
+short_description: "筛选金属构件深化设计服务采购线索并核验原文依据"
+description: "查询金属构件深化设计、加工图及施工图深化等明确服务采购线索，区分独立设计服务与供货施工包内工作，并按公告原文整理范围和节点。"
+default_prompt: "使用 $metal-component-detailing-design-procurement 查询金属构件深化设计服务采购商机，默认近30天第1页，区分独立设计采购与工程包内服务，并附原文依据。"
+examples_zh:
+  - "查询近30天全国金属构件深化设计服务采购意向和招标公告，先展示第1页，并列出匹配依据及原文链接。"
+  - "核验这份钢构件加工图深化采购公告，整理服务范围、成果、交付节点、验收和费用口径；未披露内容按原文标注。"
+  - "分析某地区近6个月金属栏杆及钢构件深化设计服务采购样本，区分独立设计采购和工程包内服务，并说明样本限制。"
+examples_en:
+  - "Find procurement intentions and tender notices for metal component detailing nationwide from the past 30 days, starting with page one and listing evidence and source links."
+  - "Review this steel-component fabrication-drawing procurement notice and summarize scope, deliverables, milestones, acceptance, and fee basis as disclosed."
+  - "Analyze a six-month regional sample of metal railing and steel-component detailing procurement, distinguishing standalone design from bundled services and stating sample limits."
+interface:
+  display_name: "金属构件深化设计服务采购商机"
+  short_description: "筛选金属构件深化设计服务采购线索并核验原文依据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $metal-component-detailing-design-procurement 查询金属构件深化设计服务采购商机，默认近30天第1页，区分独立设计采购与工程包内服务，并附原文依据。"
